@@ -53,3 +53,7 @@ Experts were chosen because they:
 2. **Publish original research** — not just commentary; they run studies and share numbers
 3. **Cover different angles** — strategy, technical, operations, measurement, and ethics are all represented
 4. **Are actively publishing in 2025** — all content collected reflects the current AI search landscape
+
+## Final Deliverable
+
+- playbook.md
